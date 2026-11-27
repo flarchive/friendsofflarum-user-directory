@@ -1,0 +1,99 @@
+// Core's `.Button--icon()` hides the label outright, leaving these buttons
+// without an accessible name, so the label is only visually hidden here.
+.UserDirectory-iconButton() {
+    width: 36px;
+    padding: 8px 0;
+    text-align: center;
+
+    > .Button-label {
+        .visually-hidden();
+    }
+}
+
+.User--directory {
+    .IndexPage-toolbar {
+        row-gap: 10px;
+
+        .IndexPage-toolbar-view {
+            flex-grow: 1;
+        }
+
+        .item-search {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        // Icon-only buttons size to their icon, a few pixels short of the
+        // sort and search fields beside them.
+        > ul > li > .Button,
+        > ul > li > .Dropdown > .Dropdown-toggle {
+            min-height: 36px;
+            align-items: center;
+        }
+
+        .item-sort .Select {
+            width: 200px;
+
+            .Select-input {
+                width: 100%;
+            }
+        }
+
+        // fof/mailing's "email everyone" button sits beside refresh, so it
+        // matches it as an icon button.
+        .item-fof-mailing .Button {
+            .UserDirectory-iconButton();
+
+            > .Button-icon {
+                margin: 0;
+            }
+        }
+
+        // Phones: the search field takes a full row, and sort, the group
+        // filter and the actions share the one below it. Flattening both lists
+        // makes their items siblings, so they can share that row while the
+        // markup keeps the view/action split other extensions extend.
+        @media @phone {
+            flex-wrap: wrap;
+
+            .IndexPage-toolbar-view,
+            .IndexPage-toolbar-action {
+                display: contents;
+            }
+
+            .item-search {
+                order: -1;
+                flex-basis: 100%;
+            }
+
+            .item-sort {
+                flex: 1 1 0;
+                min-width: 0;
+
+                .Select {
+                    width: 100%;
+                }
+            }
+
+            // The filter icon is the dropdown's caret, so it stays put.
+            .item-filterGroups .Dropdown-toggle {
+                .UserDirectory-iconButton();
+
+                > .Button-caret {
+                    margin: 0;
+                }
+            }
+        }
+    }
+}
+
+.item-filterGroups .GroupFilterButton {
+    display: flex;
+
+    .Button-label {
+        width: 100%;
+    }
+    .ButtonCheck {
+        margin-left: 10px;
+    }
+}
