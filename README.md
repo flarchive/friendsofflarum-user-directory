@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of flagrow/user-directory.** Not for installation: use [Packagist](https://packagist.org/packages/flagrow/user-directory) or the [upstream repository](https://github.com/FriendsOfFlarum/user-directory).
 
-**0** versions archived · Latest: [`2.2.0`](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v2.2.0) · License: `MIT` · Flarum: `^2.1.0-beta.1`
+**42** versions archived · Latest: [`2.2.0`](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v2.2.0) · License: `MIT` · Flarum: `^2.1.0-beta.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `0.1.0` | 2017-05-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.1.0) |
+| `0.2.0` | 2019-03-15 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.2.0) |
+| `0.2.1` | 2019-05-01 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.2.1) |
+| `0.3.0` | 2019-06-10 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.3.0) |
+| `0.3.1` | 2019-06-30 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.3.1) |
+| `0.3.2` | 2019-07-09 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.3.2) |
+| `0.3.3` | 2019-07-16 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.3.3) |
+| `0.3.4` | 2020-03-11 | `^0.1.0-beta.8` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.3.4) |
+| `0.4.0` | 2020-11-14 | `^0.1.0-beta.14` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.4.0) |
+| `0.5.0` | 2020-12-16 | `^0.1.0-beta.15` | [Browse](https://github.com/flarchive/friendsofflarum-user-directory/tree/archive/v0.5.0) |
+
+[View all 42 versions](https://github.com/flarchive/friendsofflarum-user-directory/tags)
 
 Catalog entry: [packages/friendsofflarum-user-directory.json](https://github.com/flarchive/archive-index/blob/main/packages/friendsofflarum-user-directory.json)
 
